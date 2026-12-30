@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Taal+ Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=about-services" />
+</head>
+
+<body class="about-page">
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <a href="index.html" class="brand-logo" aria-label="Taal+ Freedom to be you">
+          <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="brand-logo-img" />
+        </a>
+
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-controls="headerNavigation"
+          aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="deliver-to" aria-label="Select delivery PIN code">
+          <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span class="deliver-text">
+            <span class="deliver-label">Deliver to</span>
+            <span class="deliver-value">Pune, 411001 <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></span>
+          </span>
+        </button>
+
+        <form class="header-search" role="search" onsubmit="return false;">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="medicineSearch" placeholder="Search medicines by name or composition"
+            aria-label="Search medicines by name or composition" />
+        </form>
+
+        <div class="header-actions">
+          <a href="index.html#consult" class="btn-consult">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polygon points="23 7 16 12 23 17 23 7"></polygon>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+            </svg>
+            Consult a doctor
+          </a>
+          <a href="#signin" class="header-icon-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Sign in</span>
+          </a>
+          <span class="header-divider" aria-hidden="true"></span>
+          <a href="checkout.html" class="header-icon-link" id="cartLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span>Cart</span>
+            <span class="header-cart-count" id="cartCount" hidden>0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="header-nav" id="headerNavigation" aria-label="Main navigation">
+      <div class="container header-nav-inner">
+        <ul class="nav-links">
+          <li><a href="services.html">Our services <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="medicine.html">Pharmacy <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="services.html#testing">Book a lab test</a></li>
+          <li><a href="index.html#reading-room">Health resources <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="about.html" class="is-active" aria-current="page">About us</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. Editorial Hero -->
+    <section class="ab-hero">
+      <div class="container ab-hero-grid">
+        <div class="ab-hero-copy">
+          <nav class="ab-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">›</span>
+            <span>About us</span>
+          </nav><br>
+          <span class="eyebrow"><span class="eyebrow-line"></span> ABOUT TAAL+ · SINCE 2006</span>
+          <h1 class="ab-hero-title">
+            Started by people living with HIV.<br />
+            <span class="ab-hero-accent">Open to everyone.</span>
+          </h1>
+          <p class="ab-hero-desc">
+            In 2006, people living with HIV started a community pharmacy in Pune to make treatment affordable and
+            accessible. Today, Taal+ brings doctors, counselling, lab testing, and a licensed pharmacy together—online
+            across India and in our Pune clinic.
+          </p>
+          <div class="ab-hero-actions">
+            <a href="index.html#consult" class="btn-dark">Book a consultation <span aria-hidden="true">→</span></a>
+            <a href="services.html" class="link-underline">Explore our services <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="ab-hero-visual">
+          <div class="ab-vertical-pill-card">
+            <div class="ab-pill-card-copy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+            <div class="ab-pill-circle-img">
+              <img src="Assets/about-consultation.jpg" alt="Doctor speaking warmly with a patient at Taal+" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Our Story (2006 -> Today) -->
+    <section class="ab-story-section" id="story">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="eyebrow"><span class="eyebrow-line"></span> OUR STORY</span>
+            <h2 class="section-title">Twenty years, one idea.</h2>
+            <p class="section-subtitle">How a community pharmacy in Pune grew into a nationwide HIV and sexual
+              healthcare team.</p>
+          </div>
+        </div>
+
+        <div class="ab-story-cards">
+          <article class="ab-story-card ab-story-card--light">
+            <span class="ab-story-tag">2006 · Pune</span>
+            <h3>Where it began</h3>
+            <p>
+              People living with HIV opened a community pharmacy in Pune so patients could access genuine antiretroviral
+              medicines at fair prices, without facing stigma or judgement at the counter.
+            </p>
+          </article>
+
+          <article class="ab-story-card ab-story-card--dark">
+            <span class="ab-story-tag">Today · Across India</span>
+            <h3>Integrated care, online &amp; in clinic</h3>
+            <p>
+              Our specialist doctors, counsellors, and licensed pharmacists work as one team—supporting patients across
+              India with HIV care, PrEP, urgent 72-hour PEP, Hepatitis B &amp; C, and mental health support.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. T-A-A-L Horizontal Layout (4-Scroll Sticky Pop) -->
+    <div class="ab-taal-scroll-track" id="taalScrollTrack">
+      <section class="ab-taal-section" aria-labelledby="taalPillarsHeading">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group">
+              <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> WHAT TAAL+ STANDS FOR</span>
+              <h2 class="section-title" id="taalPillarsHeading">Four pillars of every consultation</h2>
+            </div>
+          </div>
+
+          <div class="ab-taal-horizontal" id="taalHorizontal">
+            <article class="ab-taal-card">
+              <span class="ab-taal-letter" aria-hidden="true">T</span>
+              <h3 class="ab-taal-heading">T – Trust</h3>
+              <p>We prioritize a judgment-free, confidential space where your comfort comes first.</p>
+            </article>
+
+            <article class="ab-taal-card">
+              <span class="ab-taal-letter" aria-hidden="true">A</span>
+              <h3 class="ab-taal-heading">A – Access</h3>
+              <p>Whether online or in-person in Pune, quality consultation is always within reach.</p>
+            </article>
+
+            <article class="ab-taal-card">
+              <span class="ab-taal-letter" aria-hidden="true">A</span>
+              <h3 class="ab-taal-heading">A – Assurance</h3>
+              <p>Consistent, stigma-free support for your ongoing wellness needs.</p>
+            </article>
+
+            <article class="ab-taal-card">
+              <span class="ab-taal-letter" aria-hidden="true">L</span>
+              <h3 class="ab-taal-heading">L – Learning</h3>
+              <p>We believe informed choices lead to better outcomes — we’re here to guide you through them.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 4. Our Approach (Light Background) -->
+    <section class="ab-approach-section" id="approach">
+      <div class="container">
+        <div class="ab-approach-block">
+          <div class="ab-approach-header">
+            <span class="eyebrow"><span class="eyebrow-line"></span> OUR APPROACH</span>
+            <h2 class="section-title">Care designed around your life, not just a prescription.</h2>
+            <p>
+              Whether you’re starting PrEP, seeking urgent PEP within 72 hours, or managing long-term ART, our doctors,
+              lab partners, and pharmacists coordinate every step quietly and reliably.
+            </p>
+            <a href="services.html" class="link-underline">Explore our services <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="ab-approach-steps">
+            <article class="ab-approach-point">
+              <div class="ab-approach-img">
+                <img src="Assets/approach-1.jpg" alt="Doctor listening attentively to a patient during consultation" />
+              </div>
+              <div class="ab-approach-body">
+                <span class="ab-point-num">01</span>
+                <h3>Listen first, explain plainly</h3>
+                <p>Unrushed consultations where every question is answered in clear, everyday language.</p>
+              </div>
+            </article>
+
+            <article class="ab-approach-point">
+              <div class="ab-approach-img">
+                <img src="Assets/approach-2.jpg" alt="Doctor and pharmacist reviewing a prescription together" />
+              </div>
+              <div class="ab-approach-body">
+                <span class="ab-point-num">02</span>
+                <h3>Doctor &amp; pharmacy under one roof</h3>
+                <p>Registered pharmacists verify every prescription and coordinate timely refills.</p>
+              </div>
+            </article>
+
+            <article class="ab-approach-point">
+              <div class="ab-approach-img">
+                <img src="Assets/approach-3.jpg" alt="Patient at home with laptop and unmarked parcel delivery" />
+              </div>
+              <div class="ab-approach-body">
+                <span class="ab-point-num">03</span>
+                <h3>Discreet by default</h3>
+                <p>Private video calls and plain, unmarked parcels with zero medicine names on the outside.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Our Expert Doctors (Private Introduction) -->
+    <section class="ab-doc-privacy-section" id="doctors">
+      <div class="container ab-doc-privacy-grid">
+        <div class="ab-doc-privacy-copy">
+          <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> OUR EXPERT DOCTORS</span>
+          <h2 class="section-title">Experienced doctors.<br />A private introduction.</h2>
+          <p class="ab-doc-privacy-desc">
+            Our doctors work in HIV, hepatitis and sexual health every day. We keep their profiles off this page, and
+            introduce you personally when you book.
+          </p>
+          <div class="ab-doc-privacy-actions">
+            <a href="index.html#consult" class="btn-lime">Book a consultation <span aria-hidden="true">→</span></a>
+            <a href="tel:+917030920606" class="btn-outline-white">Ask about our doctors</a>
+          </div>
+        </div>
+
+        <div class="ab-doc-privacy-card">
+          <h3>Before you share anything, you will know who you are talking to</h3>
+          <ul class="ab-doc-privacy-list">
+            <li>
+              <span class="ab-check-icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Their name</strong>
+                <p>Your doctor introduces themselves at the start.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ab-check-icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Their qualifications</strong>
+                <p>Ask about their training and experience with your concern.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ab-check-icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Their medical registration number</strong>
+                <p>It is on your prescription too, so you can check it yourself.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Why Taal+ Exists: Our Vision & Our Promise -->
+    <section class="ab-vp-section" id="vision-promise">
+      <div class="container">
+        <div class="ab-vp-header">
+          <span class="eyebrow"><span class="eyebrow-line"></span> WHY TAAL+ EXISTS</span>
+          <h2 class="section-title">Built so nobody faces care alone.</h2>
+          <p class="ab-vp-lead">
+            Taal+ exists so every person seeking HIV prevention, ongoing treatment, or sexual healthcare finds a safe,
+            medically sound space—without stigma, delays, or judgement.
+          </p>
+        </div>
+
+        <div class="ab-vp-grid">
+          <article class="ab-vp-card">
+            <h3>Our Vision</h3>
+            <p>
+              An India where everyone—regardless of identity, location, or status—can access accurate HIV care,
+              PrEP, PEP, and sexual health support with complete dignity and peace of mind.
+            </p>
+          </article>
+
+          <article class="ab-vp-card">
+            <h3>Our Promise</h3>
+            <p>
+              From your first consultation to your next refill, we promise strict confidentiality, genuine
+              manufacturer-sourced medicines, and a care team that listens without judgement.
+            </p>
+          </article>
+        </div>
+
+        <div class="ab-vp-pillars" aria-label="Our core commitments">
+          <div class="ab-vp-pillar-pill">No judgement</div>
+          <div class="ab-vp-pillar-pill">No stigma</div>
+          <div class="ab-vp-pillar-pill">No compromise on privacy</div>
+          <div class="ab-vp-pillar-pill">No unverified medicines</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Let's talk in confidence CTA Banner -->
+    <section class="confidence-banner" id="consult">
+      <div class="container confidence-inner">
+        <div class="confidence-text">
+          <h2>Let’s talk in confidence.</h2>
+          <p>Meet a doctor online or at our Pune clinic.</p>
+        </div>
+        <div class="confidence-actions">
+          <a href="index.html#consult" class="btn-dark">Book a consultation <span aria-hidden="true">→</span></a>
+          <a href="tel:+917030920606" class="btn-outline-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            Call the care team
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-box">
+            <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="footer-logo-img" />
+          </div>
+          <p class="footer-tagline">Community-led HIV and sexual healthcare since 2006.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul>
+            <li><a href="index.html#consult">Book a consultation</a></li>
+            <li><a href="services.html#prep">HIV prevention (PrEP)</a></li>
+            <li><a href="services.html#pep">Urgent PEP support</a></li>
+            <li><a href="services.html#art">HIV treatment (ART)</a></li>
+            <li><a href="services.html#testing">Lab testing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pharmacy</h4>
+          <ul>
+            <li><a href="medicine.html">Find medicines</a></li>
+            <li><a href="checkout.html">Upload prescription</a></li>
+            <li><a href="medicine.html">Refill an order</a></li>
+            <li><a href="index.html#delivery">Track a delivery</a></li>
+            <li><a href="index.html#delivery">Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="index.html#reading-room">The reading room</a></li>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="about.html#approach">Our approach</a></li>
+            <li><a href="index.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#footer">Contact us</a></li>
+            <li><a href="tel:+917030920606">WhatsApp us</a></li>
+            <li><a href="#signin">Sign in</a></li>
+            <li><a href="#footer">Order support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contact-bar">
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>401–404 Ganga Prestige Arcade, Laxmi Road,<br />New Nana Peth, Pune, Maharashtra 411002</span>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+          </svg>
+          <a href="tel:+917030920606">+91 70309 20606</a>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <a href="mailto:contact@taalhealthcare.com">contact@taalhealthcare.com</a>
+        </div>
+
+        <a href="#footer" class="directions-link">Get directions <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="footer-disclaimer-row">
+        <p>Health information on this site is for education. For personal medical advice, please speak to a doctor.</p>
+        <div class="footer-socials">
+          <a href="#footer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="#footer">Facebook <span aria-hidden="true">↗</span></a>
+          <a href="#footer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 TAAL PLUS CHC PVT. LTD.</p>
+        <div class="footer-legal">
+          <a href="#footer">Privacy policy</a>
+          <a href="#footer">Terms of use</a>
+          <a href="#footer">Disclaimer</a>
+          <a href="#footer">Refund policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart-store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

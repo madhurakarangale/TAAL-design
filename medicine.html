@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F5F7F4" />
+    <title>All Medicines — Taal+ Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="medicine-page">
+    <header class="site-header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <a href="index.html" class="brand-logo" aria-label="Taal+ Freedom to be you">
+                    <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="brand-logo-img" />
+                </a>
+
+                <button type="button" class="deliver-to" aria-label="Select delivery PIN code">
+                    <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span class="deliver-text">
+                        <span class="deliver-label">Deliver to</span>
+                        <span class="deliver-value">Pune, 411001 <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></span>
+                    </span>
+                </button>
+
+                <form class="header-search" role="search" onsubmit="return false;">
+                    <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="search" id="medicineSearch" placeholder="Search medicines by name or composition"
+                        aria-label="Search medicines by name or composition" />
+                </form>
+
+                <div class="header-actions">
+                    <a href="index.html#consult" class="btn-consult">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                        Consult a doctor
+                    </a>
+                    <a href="#signin" class="header-icon-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Sign in</span>
+                    </a>
+                    <span class="header-divider" aria-hidden="true"></span>
+                    <a href="checkout.html" class="header-icon-link" id="cartLink">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                        <span>Cart</span>
+                        <span class="header-cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="header-nav" aria-label="Main navigation">
+            <div class="container header-nav-inner">
+                <ul class="nav-links">
+                    <li><a href="services.html">Our services <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></a></li>
+                    <li><a href="medicine.html">Pharmacy <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></a></li>
+                    <li><a href="index.html#services">Book a lab test</a></li>
+                    <li><a href="index.html#reading-room">Health resources <svg class="chevron" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg></a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="med-v2-main">
+        <div class="container med-v2-container">
+            <!-- 1. Hero Banner -->
+            <section class="med-v2-hero" aria-label="Life-Saving Medicines banner">
+                <div class="med-v2-hero-copy">
+                    <h1>Life-Saving Medicines, On Time</h1>
+                    <form class="med-v2-hero-search" id="bannerSearchForm" role="search">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="search" id="bannerMedicineSearch"
+                            placeholder="Search medicines, salts, or brands..."
+                            aria-label="Search medicines, salts, or brands" />
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                <div class="med-v2-hero-media">
+                    <img src="Assets/medinicine-spill.png" alt="Prescription medicine bottle and capsules" />
+                </div>
+            </section>
+
+            <!-- 2. Shop by Categories -->
+            <section class="med-v2-categories" aria-labelledby="categoriesHeading">
+                <div class="med-v2-section-head">
+                    <h2 id="categoriesHeading">Shop by Categories</h2>
+                    <button type="button" class="med-v2-view-all" id="viewAllCategoriesBtn">
+                        View all <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+                <div class="med-v2-cat-grid" id="categoryGrid">
+                    <button type="button" class="med-v2-cat-card" data-category="Pain Relief">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="9" cy="14" r="3"></circle>
+                                <path d="M12 11l6-6"></path>
+                                <path d="M15 5h3v3"></path>
+                                <circle cx="15" cy="16" r="2.5"></circle>
+                            </svg>
+                        </span>
+                        <span>Pain Relief</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Antibiotics">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M10.5 20.5l10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"></path>
+                                <path d="M8.5 8.5l7 7"></path>
+                            </svg>
+                        </span>
+                        <span>Antibiotics</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Vitamins">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="6" y="7" width="12" height="13" rx="2"></rect>
+                                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path>
+                                <path d="M12 11v5"></path>
+                                <path d="M9.5 13.5h5"></path>
+                            </svg>
+                        </span>
+                        <span>Vitamins &amp; Supplements</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Diabetes Care">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                            </svg>
+                        </span>
+                        <span>Diabetes Care</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Heart Care">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                                <path d="M6 12h3l1.5-2.5L13 14l1.5-2H18"></path>
+                            </svg>
+                        </span>
+                        <span>Heart Care</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Respiratory Care">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 4v8"></path>
+                                <path d="M12 12c-2-1-5-1-6.5 2s-1 6 1.5 6 4-2 5-4"></path>
+                                <path d="M12 12c2-1 5-1 6.5 2s1 6-1.5 6-4-2-5-4"></path>
+                            </svg>
+                        </span>
+                        <span>Respiratory Care</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Gastro Care">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M10 4c0 3 2 4 4 4s4 2 4 6-3 6-7 6-5-3-4-6c1-2 3-2 3-4"></path>
+                            </svg>
+                        </span>
+                        <span>Gastro Care</span>
+                    </button>
+
+                    <button type="button" class="med-v2-cat-card" data-category="Skin Care">
+                        <span class="med-v2-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3a6 6 0 0 0 0 12c3.3 0 6-2.7 6-6 0-3.3-2.7-6-6-6z"></path>
+                                <path d="M9 19c1.5-1 4.5-1 6 0"></path>
+                            </svg>
+                        </span>
+                        <span>Skin Care</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- 3. Care Plan Promo Strip -->
+            <section class="med-v2-careplan" aria-label="Care Plan Membership">
+                <div class="med-v2-careplan-avatar">
+                    <img src="Assets/doc-sunil.jpg" alt="Care Plan member" />
+                </div>
+                <div class="med-v2-careplan-copy">
+                    <div class="med-v2-careplan-top">
+                        <span class="med-v2-careplan-pill">Care Plan</span>
+                        <span>now starting at ₹165 for 3 months</span>
+                    </div>
+                    <strong>Get extra 5% savings on your orders. Free shipping, same-day delivery and more.</strong>
+                    <p>Become a member today!</p>
+                </div>
+                <a href="index.html#consult" class="med-v2-careplan-btn">Know More</a>
+            </section>
+
+            <!-- 4. Horizontal Filter & Sort Bar -->
+            <div class="med-v2-filter-bar" id="catalogSection">
+                <div class="med-v2-filters-left">
+                    <span class="med-v2-filter-label" style="color: white;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                        </svg>
+                        Filters
+                    </span>
+
+                    <select id="filterCategory" class="med-v2-filter-select" aria-label="Filter by category">
+                        <option value="all">Category</option>
+                        <option value="HIV Care">HIV / ART Care</option>
+                        <option value="Pain Relief">Pain Relief</option>
+                        <option value="Antibiotics">Antibiotics</option>
+                        <option value="Vitamins">Vitamins &amp; Supplements</option>
+                        <option value="Diabetes Care">Diabetes Care</option>
+                        <option value="Heart Care">Heart Care</option>
+                    </select>
+
+                    <select id="filterBrand" class="med-v2-filter-select" aria-label="Filter by brand">
+                        <option value="all">Brand</option>
+                        <option value="Emcure">Emcure</option>
+                        <option value="Cipla">Cipla</option>
+                        <option value="Aurobindo Pharma">Aurobindo Pharma</option>
+                        <option value="Spegra">Spegra</option>
+                    </select>
+
+                    <select id="filterPrice" class="med-v2-filter-select" aria-label="Filter by price range">
+                        <option value="all">Price Range</option>
+                        <option value="0-100">Under ₹100</option>
+                        <option value="100-300">₹100 – ₹300</option>
+                        <option value="300-500">₹300 – ₹500</option>
+                        <option value="500-99999">Above ₹500</option>
+                    </select>
+
+                    <select id="filterOffer" class="med-v2-filter-select" aria-label="Filter by offers">
+                        <option value="all">Offers</option>
+                        <option value="app">App Only Offer</option>
+                        <option value="cashback">Cashback Offer</option>
+                        <option value="discount">Discount Offer</option>
+                    </select>
+                </div>
+
+                <label class="med-v2-sort-wrap">
+                    <span style="color: white;">Sort by:</span>
+                    <select id="sortSelect" aria-label="Sort medicines">
+                        <option value="popularity">Popularity</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="discount">Highest Discount</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- 5. 3-Column Medicine Product Grid -->
+            <div class="med-v2-products-grid" id="medicineProductsGrid"></div>
+
+            <p class="med-empty-results" id="emptyResultsMsg" hidden>
+                No medicines match your current filters. Try changing your filters or click "View all" in categories.
+            </p>
+
+            <!-- 6. Featured Brands (Full-Width Dark Green Bar + Full-Width White Logo Strip) -->
+            <section class="med-v2-brands" aria-labelledby="featuredBrandsHeading">
+                <div class="container">
+                    <div class="med-v2-section-head">
+                        <h2 id="featuredBrandsHeading">Featured Brands</h2>
+                        <!-- <button type="button" class="med-v2-view-all" id="resetBrandFilter">
+                            View all brands <span aria-hidden="true">→</span>
+                        </button> -->
+                    </div>
+                </div>
+                <div class="med-v2-brands-bar">
+                    <div class="container med-v2-brands-bar-inner">
+                        <button type="button" class="med-v2-brand-tile" data-brand="Emcure"
+                            aria-label="Filter by Emcure">
+                            <img src="Assets/Emcure.png" alt="Emcure" />
+                        </button>
+                        <span class="med-v2-brand-sep" aria-hidden="true"></span>
+                        <button type="button" class="med-v2-brand-tile" data-brand="Cipla" aria-label="Filter by Cipla">
+                            <img src="Assets/Cipla_logo.webp" alt="Cipla" />
+                        </button>
+                        <span class="med-v2-brand-sep" aria-hidden="true"></span>
+                        <button type="button" class="med-v2-brand-tile" data-brand="Aurobindo Pharma"
+                            aria-label="Filter by Aurobindo Pharma">
+                            <img src="Assets/Aurobindo_Pharma_logo.webp" alt="Aurobindo Pharma" />
+                        </button>
+                        <span class="med-v2-brand-sep" aria-hidden="true"></span>
+                        <button type="button" class="med-v2-brand-tile" data-brand="Spegra"
+                            aria-label="Filter by Spegra">
+                            <span class="med-v2-brand-wordmark">Spegra<sup>®</sup></span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. About All Medicines -->
+            <section class="med-v2-about">
+                <h3>About All Medicines</h3>
+                <p>
+                    Find genuine and affordable medicines online at taal+. From pain relief and antibiotics to vitamins
+                    and
+                    supplements, we offer a wide range of trusted brands like Emcure, Cipla, Aurobindo Pharma and
+                    Spegra. Get fast
+                    delivery, easy online ordering and expert guidance for all your health needs.
+                </p>
+                <p id="aboutMoreText" hidden>
+                    Every order is dispensed by licensed partner pharmacies with strict quality checks and discreet
+                    packaging.
+                    Upload your prescription at checkout for quick pharmacist verification and hassle-free refills
+                    delivered right
+                    to your doorstep across India.
+                </p>
+                <button type="button" class="med-v2-read-more" id="readMoreBtn" aria-expanded="false">
+                    Read more <span aria-hidden="true">⌄</span>
+                </button>
+            </section>
+
+            <!-- 8. Trust Strip -->
+            <section class="med-v2-trust-strip" aria-label="Pharmacy highlights">
+                <div class="med-v2-trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <div>
+                        <strong>1M+</strong>
+                        <span>Happy Customers</span>
+                    </div>
+                </div>
+                <span class="med-v2-trust-sep" aria-hidden="true"></span>
+                <div class="med-v2-trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <rect x="1" y="3" width="15" height="13"></rect>
+                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                    </svg>
+                    <div>
+                        <strong>Free Delivery</strong>
+                        <span>on orders above ₹499</span>
+                    </div>
+                </div>
+                <span class="med-v2-trust-sep" aria-hidden="true"></span>
+                <div class="med-v2-trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <div>
+                        <strong>100% Genuine</strong>
+                        <span>Medicines</span>
+                    </div>
+                </div>
+                <span class="med-v2-trust-sep" aria-hidden="true"></span>
+                <div class="med-v2-trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                        <path
+                            d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z">
+                        </path>
+                    </svg>
+                    <div>
+                        <strong>24x7</strong>
+                        <span>Expert Support</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Frequently Asked Questions (FAQs) -->
+            <section class="med-v2-faq" aria-labelledby="medFaqHeading">
+                <div class="med-v2-section-head">
+                    <h2 id="medFaqHeading">Frequently Asked Questions (FAQs)</h2>
+                    <a href="index.html#faq" class="med-v2-view-all">View all FAQs <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item open">
+                        <button type="button" class="faq-question" aria-expanded="true">
+                            <span>What should I do after a possible HIV exposure?</span>
+                            <span class="faq-toggle" aria-hidden="true">−</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Go to the nearest emergency department or speak to a doctor immediately. PEP must start
+                                within 72 hours of exposure. The sooner you start, the better. Don’t wait for a
+                                callback.</p>
+                            <a href="index.html#consult" class="faq-inline-link">Get urgent PEP help <span
+                                    aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Are these medicines genuine?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. All medicines are sourced directly from authorized distributors and licensed
+                                manufacturers including Emcure, Cipla, and Aurobindo Pharma with verified batch numbers
+                                and expiry dates.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Do you deliver across India?</span>
+                            <span class="faq-toggle" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we deliver in plain, discreet packaging across major cities and serviceable PIN
+                                codes throughout India. Orders above ₹499 qualify for free delivery.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo-box">
+                        <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="footer-logo-img" />
+                    </div>
+                    <p class="footer-tagline">Community-led HIV and sexual healthcare since 2006.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Care</h4>
+                    <ul>
+                        <li><a href="index.html#consult">Book a consultation</a></li>
+                        <li><a href="index.html#services">HIV prevention (PrEP)</a></li>
+                        <li><a href="index.html#faq">Urgent PEP support</a></li>
+                        <li><a href="index.html#services">HIV treatment (ART)</a></li>
+                        <li><a href="index.html#services">Lab testing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Pharmacy</h4>
+                    <ul>
+                        <li><a href="medicine.html">Find medicines</a></li>
+                        <li><a href="checkout.html">Upload prescription</a></li>
+                        <li><a href="medicine.html">Refill an order</a></li>
+                        <li><a href="index.html#delivery">Track a delivery</a></li>
+                        <li><a href="index.html#delivery">Shipping &amp; returns</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="index.html#reading-room">The reading room</a></li>
+                        <li><a href="index.html#doctors">Meet the doctors</a></li>
+                        <li><a href="about.html">Our story</a></li>
+                        <li><a href="index.html#faq">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#footer">Contact us</a></li>
+                        <li><a href="tel:+917030920606">WhatsApp us</a></li>
+                        <li><a href="#signin">Sign in</a></li>
+                        <li><a href="#footer">Order support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-contact-bar">
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>401–404 Ganga Prestige Arcade, Laxmi Road,<br />New Nana Peth, Pune, Maharashtra 411002</span>
+                </div>
+
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                    <a href="tel:+917030920606">+91 70309 20606</a>
+                </div>
+
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <a href="mailto:contact@taalhealthcare.com">contact@taalhealthcare.com</a>
+                </div>
+
+                <a href="#footer" class="directions-link">Get directions <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="footer-disclaimer-row">
+                <p>Health information on this site is for education. For personal medical advice, please speak to a
+                    doctor.</p>
+                <div class="footer-socials">
+                    <a href="#footer">Instagram <span aria-hidden="true">↗</span></a>
+                    <a href="#footer">Facebook <span aria-hidden="true">↗</span></a>
+                    <a href="#footer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 TAAL PLUS CHC PVT. LTD.</p>
+                <div class="footer-legal">
+                    <a href="#footer">Privacy policy</a>
+                    <a href="#footer">Terms of use</a>
+                    <a href="#footer">Disclaimer</a>
+                    <a href="#footer">Refund policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart-store.js"></script>
+    <script src="medicine.js"></script>
+</body>
+
+</html>

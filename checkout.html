@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F5F7F4" />
+  <title>Checkout — Taal+ Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=checkout-stepper-orange" />
+</head>
+<body class="checkout-page">
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <a href="index.html" class="brand-logo" aria-label="Taal+ Freedom to be you">
+          <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="brand-logo-img" />
+        </a>
+
+        <button type="button" class="deliver-to" aria-label="Select delivery PIN code">
+          <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span class="deliver-text">
+            <span class="deliver-label">Deliver to</span>
+            <span class="deliver-value">Pune, 411001 <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></span>
+          </span>
+        </button>
+
+        <form class="header-search" role="search" onsubmit="return false;">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="medicineSearch" placeholder="Search medicines by name or composition"
+            aria-label="Search medicines by name or composition" />
+        </form>
+
+        <div class="header-actions">
+          <a href="index.html#consult" class="btn-consult">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polygon points="23 7 16 12 23 17 23 7"></polygon>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+            </svg>
+            Consult a doctor
+          </a>
+          <a href="#signin" class="header-icon-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Sign in</span>
+          </a>
+          <span class="header-divider" aria-hidden="true"></span>
+          <a href="checkout.html" class="header-icon-link" id="cartLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span>Cart</span>
+            <span class="header-cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <div class="container header-nav-inner">
+        <ul class="nav-links">
+          <li><a href="services.html">Our services <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="medicine.html">Pharmacy <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="index.html#services">Book a lab test</a></li>
+          <li><a href="index.html#reading-room">Health resources <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+        <!-- <div class="nav-utility">
+          <a href="#medicines" class="utility-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="12" y1="18" x2="12" y2="12"></line>
+              <polyline points="9 15 12 12 15 15"></polyline>
+            </svg>
+            Upload prescription
+          </a>
+          <a href="#delivery" class="utility-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+              </path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            Track order
+          </a>
+        </div> -->
+      </div>
+    </nav>
+  </header>
+
+  <main class="checkout-main">
+    <div class="container checkout-container">
+      <!-- Checkout Stepper -->
+      <nav class="checkout-stepper" id="checkoutStepper" aria-label="Checkout progress" data-current-step="details">
+        <ol>
+          <li class="is-complete" data-progress-step="cart">
+            <span class="checkout-step-marker" aria-hidden="true">✓</span>
+            <span class="checkout-step-label">Cart</span>
+          </li>
+          <li class="is-current" data-progress-step="details" aria-current="step">
+            <span class="checkout-step-marker" aria-hidden="true">2</span>
+            <span class="checkout-step-label">Details</span>
+          </li>
+          <li data-progress-step="payment">
+            <span class="checkout-step-marker" aria-hidden="true">3</span>
+            <span class="checkout-step-label">Payment</span>
+          </li>
+        </ol>
+      </nav>
+
+      <section class="checkout-empty" id="checkoutEmpty" role="status" hidden>
+        <a href="product.html" class="checkout-empty-icon" aria-label="Browse medicines">＋</a>
+        <h2>Your cart is empty</h2>
+        <p>Add a medicine to your cart and it will appear here.</p>
+      </section>
+
+      <!-- Main 2-Column Checkout Layout -->
+      <div class="checkout-layout" id="checkoutLayout">
+        <div class="checkout-primary-column">
+          <!-- Your Cart Card -->
+          <section class="checkout-card checkout-cart-card" id="checkoutCartCard" aria-labelledby="cartHeading">
+            <div class="checkout-card-heading">
+              <h2 id="cartHeading" class="checkout-cart-title">
+                Your Cart <span class="checkout-item-count-inline" id="checkoutItemCount">(0 items)</span>
+              </h2>
+              <a href="medicine.html" class="checkout-edit-cart-link" id="editCartLink">
+                Edit Cart
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </a>
+            </div>
+            <div class="checkout-cart-items" id="checkoutCartItems"></div>
+          </section>
+
+          <!-- Available Offers Card -->
+          <section class="checkout-offers-card" id="checkoutOffersCard" aria-labelledby="offersHeading">
+            <div class="checkout-offers-header">
+              <div class="checkout-offers-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+                <h2 id="offersHeading">Available Offers</h2>
+              </div>
+              <button type="button" class="checkout-view-offers-btn" id="viewAllOffersBtn" aria-expanded="false">
+                View all offers <span aria-hidden="true">→</span>
+              </button>
+            </div>
+            <div class="checkout-offers-grid" id="offersGrid" role="group" aria-label="Available offers">
+              <button type="button" class="checkout-offer-tile checkout-offer-tile--app" data-offer-id="app27"
+                data-discount-type="percent" data-discount-value="10" data-offer-label="APP27">
+                <span class="checkout-offer-copy">
+                  <span class="checkout-offer-pill"> OFFER</span>
+                  <strong>Get upto 27% OFF</strong>
+                </span>
+                <span class="checkout-offer-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <path
+                      d="M18 2l3.8 3.1 4.9-.3 2.1 4.4 4.4 2.1-.3 4.9L36 18l-3.1 3.8.3 4.9-4.4 2.1-2.1 4.4-4.9-.3L18 36l-3.8-3.1-4.9.3-2.1-4.4-4.4-2.1.3-4.9L0 18l3.1-3.8-.3-4.9 4.4-2.1 2.1-4.4 4.9.3L18 2z"
+                      fill="#A93065" />
+                    <text x="18" y="23" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700"
+                      font-family="Plus Jakarta Sans, sans-serif">%</text>
+                  </svg>
+                </span>
+              </button>
+
+              <button type="button" class="checkout-offer-tile" data-offer-id="flat150" data-discount-type="flat"
+                data-discount-value="150" data-offer-label="FLAT150">
+                <span class="checkout-offer-icon checkout-offer-icon--gift" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="8" width="18" height="4" rx="1" fill="#1D7A56" />
+                    <rect x="4" y="12" width="16" height="9" rx="1.5" fill="#2A9B6E" />
+                    <rect x="11" y="8" width="2" height="13" fill="#E05252" />
+                    <path d="M12 8C10 4 6 5 8 8h4zm0 0c2-4 6-3 4 0h-4z" fill="#E05252" />
+                  </svg>
+                </span>
+                <span class="checkout-offer-label">Flat ₹150 OFF</span>
+              </button>
+
+              <button type="button" class="checkout-offer-tile is-active" data-offer-id="save100"
+                data-discount-type="flat" data-discount-value="100" data-offer-label="SAVE100">
+                <span class="checkout-offer-icon checkout-offer-icon--wallet" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="2" y="6" width="20" height="14" rx="2.5" fill="#1F7A54" />
+                    <rect x="15" y="11" width="7" height="4.5" rx="1.2" fill="#4DC18A" />
+                    <circle cx="17.5" cy="13.25" r="0.9" fill="#FFFFFF" />
+                    <rect x="5" y="4" width="11" height="3" rx="1" fill="#77D4A3" />
+                  </svg>
+                </span>
+                <span class="checkout-offer-label">Get 10% cashback</span>
+              </button>
+            </div>
+            <p class="checkout-offers-status" id="offersStatus" role="status" hidden></p>
+          </section>
+
+          <!-- Details Step Panel: Billing & Shipping Address -->
+          <section class="checkout-step-panel" id="detailsPanel" aria-labelledby="deliveryHeading">
+            <form id="deliveryDetailsForm" class="checkout-form">
+              <section class="checkout-card checkout-address-card">
+                <div class="checkout-card-heading checkout-address-header">
+                  <div class="checkout-address-title-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <h2 id="deliveryHeading">Billing &amp; Shipping Address</h2>
+                  </div>
+                  <button type="button" class="checkout-change-address-btn" id="changeAddressButton">
+                    Change Address
+                  </button>
+                </div>
+
+                <!-- Selected Address Summary View (matches reference screenshot) -->
+                <div class="checkout-selected-address-card" id="selectedAddressView">
+                  <div class="checkout-selected-address-body">
+                    <strong class="checkout-addr-name" id="displayAddrName">Madhura Karangale</strong>
+                    <p class="checkout-addr-line" id="displayAddrLine1">123 Green Park, Near ABC School</p>
+                    <p class="checkout-addr-line" id="displayAddrLine2">Pune, Maharashtra – 411001</p>
+                    <span class="checkout-addr-pill" id="displayAddrTag">Home &bull; Default</span>
+                  </div>
+                  <label class="checkout-deliver-checkbox">
+                    <input type="checkbox" id="deliverToAddressCheckbox" checked />
+                    <span>Deliver to this address</span>
+                  </label>
+                </div>
+
+                <!-- Saved Addresses Picker (toggled by Change Address) -->
+                <div class="checkout-saved-addresses" id="savedAddressSection" hidden>
+                  <p class="checkout-saved-address-heading">Select a billing and shipping address</p>
+                  <div class="checkout-saved-address-list" id="savedAddressList" role="radiogroup"
+                    aria-label="Saved addresses"></div>
+                  <button type="button" class="checkout-secondary-button checkout-add-another-address"
+                    id="showAddressFormButton">+ Add a new address</button>
+                  <button type="button" class="checkout-secondary-button checkout-close-picker-btn"
+                    id="closeAddressPickerButton">Done</button>
+                </div>
+
+                <!-- Add New Address Form (toggled) -->
+                <div id="addressFormFields" hidden>
+                  <p class="checkout-required-note"><b class="checkout-required">*</b> Mandatory fields</p>
+                  <div class="checkout-field-grid">
+                    <label class="checkout-field">
+                      <span>Phone <b class="checkout-required">*</b></span>
+                      <span class="checkout-phone-field">
+                        <select name="countryCode" aria-label="Country code">
+                          <option value="+91">+91</option>
+                        </select>
+                        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="[0-9]{10}"
+                          placeholder="10-digit mobile number" required />
+                      </span>
+                    </label>
+                    <label class="checkout-field">
+                      <span>Email Address <b class="checkout-required">*</b></span>
+                      <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>First Name <b class="checkout-required">*</b></span>
+                      <input type="text" name="firstName" autocomplete="given-name" required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>Last Name <b class="checkout-required">*</b></span>
+                      <input type="text" name="lastName" autocomplete="family-name" required />
+                    </label>
+                    <label class="checkout-field checkout-field-full">
+                      <span>Full Address <b class="checkout-required">*</b></span>
+                      <textarea name="address" autocomplete="street-address" rows="2"
+                        placeholder="House number, street name, landmark" required></textarea>
+                    </label>
+                    <label class="checkout-field">
+                      <span>City <b class="checkout-required">*</b></span>
+                      <input type="text" name="city" autocomplete="address-level2" placeholder="City" required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>District <b class="checkout-required">*</b></span>
+                      <input type="text" name="district" autocomplete="address-level2" required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>PIN Code <b class="checkout-required">*</b></span>
+                      <input type="text" name="pinCode" autocomplete="postal-code" inputmode="numeric"
+                        pattern="[0-9]{6}" maxlength="6" required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>State <b class="checkout-required">*</b></span>
+                      <select name="state" autocomplete="address-level1" required>
+                        <option value="">Select a state</option>
+                        <option>Andhra Pradesh</option>
+                        <option>Arunachal Pradesh</option>
+                        <option>Assam</option>
+                        <option>Bihar</option>
+                        <option>Chhattisgarh</option>
+                        <option>Goa</option>
+                        <option>Gujarat</option>
+                        <option>Haryana</option>
+                        <option>Himachal Pradesh</option>
+                        <option>Jharkhand</option>
+                        <option>Karnataka</option>
+                        <option>Kerala</option>
+                        <option>Madhya Pradesh</option>
+                        <option>Maharashtra</option>
+                        <option>Manipur</option>
+                        <option>Meghalaya</option>
+                        <option>Mizoram</option>
+                        <option>Nagaland</option>
+                        <option>Odisha</option>
+                        <option>Punjab</option>
+                        <option>Rajasthan</option>
+                        <option>Sikkim</option>
+                        <option>Tamil Nadu</option>
+                        <option>Telangana</option>
+                        <option>Tripura</option>
+                        <option>Uttar Pradesh</option>
+                        <option>Uttarakhand</option>
+                        <option>West Bengal</option>
+                        <option>Delhi</option>
+                        <option>Jammu and Kashmir</option>
+                        <option>Ladakh</option>
+                        <option>Puducherry</option>
+                      </select>
+                    </label>
+                    <label class="checkout-field">
+                      <span>Country <b class="checkout-required">*</b></span>
+                      <select name="country" autocomplete="country-name" required>
+                        <option>India</option>
+                      </select>
+                    </label>
+                  </div>
+                  <div class="checkout-address-form-actions">
+                    <button type="button" class="checkout-primary-button checkout-save-addr-btn" id="addAddressButton">
+                      Save Address
+                    </button>
+                    <button type="button" class="checkout-secondary-button checkout-cancel-address"
+                      id="cancelAddressButton">
+                      Cancel
+                    </button>
+                  </div>
+                  <p class="checkout-address-status" id="addressFormStatus" role="status" hidden></p>
+                </div>
+
+                <div class="checkout-rx-upload" id="prescriptionUploadSection">
+                  <div class="checkout-rx-upload-header">
+                    <span class="checkout-rx-upload-title">
+
+
+                    </span>
+                    <span class="checkout-rx-optional">Optional unless required</span>
+                  </div>
+                  <br>
+
+                  <label class="checkout-rx-dropzone" for="prescriptionUpload" id="prescriptionDropzone">
+                    <input type="file" id="prescriptionUpload" name="prescription" accept=".jpg,.jpeg,.png,.pdf"
+                      class="checkout-visually-hidden" />
+                    <span class="checkout-rx-dropzone-icon" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                      </svg>
+                    </span>
+                    <span class="checkout-rx-dropzone-copy">
+                      <strong>Click to upload prescription</strong> or drag and drop
+                      <small>JPG, PNG or PDF (max 5 MB)</small>
+                    </span>
+                  </label>
+
+                  <div class="checkout-rx-file-preview" id="prescriptionFilePreview" hidden>
+                    <div class="checkout-rx-file-info">
+                      <span class="checkout-rx-file-badge" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                          <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                      </span>
+                      <div class="checkout-rx-file-meta">
+                        <strong id="prescriptionFileName"></strong>
+                        <small id="prescriptionFileSize"></small>
+                      </div>
+                    </div>
+                    <button type="button" class="checkout-rx-remove-btn" id="removePrescriptionBtn"
+                      aria-label="Remove attached prescription">Remove</button>
+                  </div>
+
+                  <p class="checkout-rx-error" id="prescriptionError" role="alert" hidden></p>
+                </div>
+
+                <p class="checkout-prescription-note" id="prescriptionNotice" hidden>
+                  <span aria-hidden="true">℞</span>
+                  A valid prescription is required for this medicine. It must be verified by a pharmacist before
+                  dispatch.
+                </p>
+              </section>
+            </form>
+          </section>
+
+          <!-- Payment Step Panel (Step 3) -->
+          <section class="checkout-step-panel" id="paymentPanel" aria-labelledby="paymentHeading" hidden>
+            <form id="paymentDetailsForm" class="checkout-form">
+              <section class="checkout-card">
+                <div class="checkout-card-heading">
+                  <div>
+                    <p class="checkout-section-kicker">STEP 3 · PAYMENT</p>
+                    <h2 id="paymentHeading">Payment details</h2>
+                  </div>
+                  <button type="button" class="checkout-text-button" id="changePaymentMethod">Change method</button>
+                </div>
+                <fieldset class="checkout-card checkout-payment-options" id="paymentMethodOptions">
+                  <legend class="checkout-card-heading">
+                    <span>
+                      <span class="checkout-section-kicker">CHOOSE HOW TO PAY</span>
+                      <span class="checkout-legend-title">Payment options</span>
+                    </span>
+                    <span class="checkout-card-icons" aria-hidden="true">UPI · Cards · COD</span>
+                  </legend>
+                  <div class="checkout-payment-methods">
+                    <label class="checkout-payment-method is-selected">
+                      <input type="radio" name="paymentMethod" value="upi" checked />
+                      <span class="payment-method-icon" aria-hidden="true">UPI</span>
+                      <span class="payment-method-copy">
+                        <strong>UPI</strong>
+                        <small>Google Pay, PhonePe, BHIM</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-method">
+                      <input type="radio" name="paymentMethod" value="card" />
+                      <span class="payment-method-icon payment-method-icon-card" aria-hidden="true">▰</span>
+                      <span class="payment-method-copy">
+                        <strong>Credit or debit card</strong>
+                        <small>Visa, Mastercard, RuPay</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-method">
+                      <input type="radio" name="paymentMethod" value="netbanking" />
+                      <span class="payment-method-icon payment-method-icon-bank" aria-hidden="true">⌂</span>
+                      <span class="payment-method-copy">
+                        <strong>Net banking</strong>
+                        <small>Pay through your bank</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-method">
+                      <input type="radio" name="paymentMethod" value="cod" />
+                      <span class="payment-method-icon payment-method-icon-cod" aria-hidden="true">₹</span>
+                      <span class="payment-method-copy">
+                        <strong>Cash on delivery</strong>
+                        <small>Pay when your order arrives</small>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+                <p class="checkout-selected-method" id="selectedPaymentSummary"></p>
+                <p class="checkout-delivery-summary" id="checkoutDeliverySummary"></p>
+
+                <div class="checkout-payment-fields" data-payment-fields="upi">
+                  <label class="checkout-field">
+                    <span>UPI ID</span>
+                    <input type="text" name="upiId" autocomplete="off" placeholder="name@bank" data-required
+                      pattern="[A-Za-z0-9._\-]+@[A-Za-z0-9.\-]+" />
+                  </label>
+                  <p class="checkout-field-hint">Use a UPI ID you can approve the payment from.</p>
+                </div>
+
+                <div class="checkout-payment-fields" data-payment-fields="card" hidden>
+                  <label class="checkout-field">
+                    <span>Name on card</span>
+                    <input type="text" name="cardName" autocomplete="cc-name" placeholder="Name as printed on card"
+                      data-required />
+                  </label>
+                  <label class="checkout-field">
+                    <span>Card number</span>
+                    <input type="text" name="cardNumber" autocomplete="cc-number" inputmode="numeric"
+                      placeholder="1234 5678 9012 3456" pattern="[0-9 ]{12,23}" maxlength="23" data-required />
+                  </label>
+                  <div class="checkout-field-grid checkout-card-expiry">
+                    <label class="checkout-field">
+                      <span>Expiry</span>
+                      <input type="text" name="expiry" autocomplete="cc-exp" placeholder="MM/YY"
+                        pattern="(0[1-9]|1[0-2])/[0-9]{2}" maxlength="5" data-required />
+                    </label>
+                    <label class="checkout-field">
+                      <span>Security code</span>
+                      <input type="password" name="cvv" autocomplete="cc-csc" inputmode="numeric" placeholder="CVV"
+                        pattern="[0-9]{3,4}" maxlength="4" data-required />
+                    </label>
+                  </div>
+                </div>
+
+                <div class="checkout-payment-fields" data-payment-fields="netbanking" hidden>
+                  <label class="checkout-field">
+                    <span>Select your bank</span>
+                    <select name="bank" data-required>
+                      <option value="">Choose a bank</option>
+                      <option>State Bank of India</option>
+                      <option>HDFC Bank</option>
+                      <option>ICICI Bank</option>
+                      <option>Axis Bank</option>
+                      <option>Other bank</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="checkout-payment-fields checkout-cod-note" data-payment-fields="cod" hidden>
+                  <span class="checkout-cod-icon" aria-hidden="true">₹</span>
+                  <p>Pay in cash when your order is delivered. Keep the amount ready for the delivery partner.</p>
+                </div>
+
+                <p class="checkout-demo-note">
+                  This is a checkout demo. Payment details are not sent to a payment provider and no charge will be
+                  made.
+                </p>
+              </section>
+            </form>
+          </section>
+
+          <!-- Order Success State -->
+          <section class="checkout-success" id="checkoutSuccess" role="status" hidden>
+            <span class="checkout-success-mark" aria-hidden="true">✓</span>
+            <p class="checkout-section-kicker">DEMO COMPLETE</p>
+            <h2>Checkout flow complete</h2>
+            <p>Your demo order <strong id="checkoutOrderNumber"></strong> is ready for review. No payment was
+              processed and no real order was placed.</p>
+            <a href="medicine.html" class="checkout-primary-link">Continue browsing</a>
+          </section>
+        </div>
+
+        <!-- Right Column: Order Summary -->
+        <aside class="checkout-summary" aria-labelledby="summaryHeading">
+          <div class="checkout-summary-card">
+            <h2 id="summaryHeading" class="checkout-summary-title">Order Summary</h2>
+            <dl class="checkout-totals">
+              <div>
+                <dt id="summaryItemsLabel">Items (0)</dt>
+                <dd id="checkoutSubtotal">₹0</dd>
+              </div>
+              <div>
+                <dt class="checkout-delivery-dt">
+                  Delivery Charges
+                  <span class="checkout-info-icon" title="Free delivery on orders above ₹499"
+                    aria-label="Free delivery on orders above ₹499">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="12" y1="16" x2="12" y2="12"></line>
+                      <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                  </span>
+                </dt>
+                <dd class="checkout-free" id="checkoutDeliveryCharge">FREE</dd>
+              </div>
+              <div class="checkout-savings-row" id="couponDiscountRow">
+                <dt>Coupon Discount</dt>
+                <dd id="checkoutSavings">- ₹0</dd>
+              </div>
+              <div class="checkout-total-row">
+                <dt>Total Amount</dt>
+                <dd id="checkoutTotal">₹0</dd>
+              </div>
+            </dl>
+
+            <div class="checkout-secure-box">
+              <span class="checkout-secure-box-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z" />
+                </svg>
+              </span>
+              <div class="checkout-secure-box-copy">
+                <strong>Safe &amp; Secure Checkout</strong>
+                <p>Your information is always secure with us.</p>
+              </div>
+            </div>
+            <br>
+            <button type="submit" class="checkout-primary-button checkout-proceed-btn" id="continueToPayment"
+              form="deliveryDetailsForm">
+              Proceed to Payment <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+
+
+
+      <!-- Bottom Action Row -->
+      <div class="checkout-bottom-cta" id="checkoutBottomCta">
+        <button type="button" class="checkout-secondary-button checkout-back-btn-inline" id="backToDetails" hidden>
+          ← Back to details
+        </button>
+        <button type="submit" class="checkout-primary-button checkout-proceed-btn" id="placeOrder"
+          form="paymentDetailsForm" hidden>
+          Place demo order <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-box">
+            <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="footer-logo-img" />
+          </div>
+          <p class="footer-tagline">Community-led HIV and sexual healthcare since 2006.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul>
+            <li><a href="#consult">Book a consultation</a></li>
+            <li><a href="#services">HIV prevention (PrEP)</a></li>
+            <li><a href="#faq">Urgent PEP support</a></li>
+            <li><a href="#services">HIV treatment (ART)</a></li>
+            <li><a href="#services">Lab testing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pharmacy</h4>
+          <ul>
+            <li><a href="medicine.html">Find medicines</a></li>
+            <li><a href="checkout.html">Upload prescription</a></li>
+            <li><a href="medicine.html">Refill an order</a></li>
+            <li><a href="index.html#delivery">Track a delivery</a></li>
+            <li><a href="index.html#delivery">Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#reading-room">The reading room</a></li>
+            <li><a href="#doctors">Meet the doctors</a></li>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#footer">Contact us</a></li>
+            <li><a href="tel:+917030920606">WhatsApp us</a></li>
+            <li><a href="#signin">Sign in</a></li>
+            <li><a href="#footer">Order support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contact-bar">
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>401–404 Ganga Prestige Arcade, Laxmi Road,<br />New Nana Peth, Pune, Maharashtra 411002</span>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+          </svg>
+          <a href="tel:+917030920606">+91 70309 20606</a>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <a href="mailto:contact@taalhealthcare.com">contact@taalhealthcare.com</a>
+        </div>
+
+        <a href="#footer" class="directions-link">Get directions <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="footer-disclaimer-row">
+        <p>Health information on this site is for education. For personal medical advice, please speak to a doctor.</p>
+        <div class="footer-socials">
+          <a href="#footer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="#footer">Facebook <span aria-hidden="true">↗</span></a>
+          <a href="#footer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 TAAL PLUS CHC PVT. LTD.</p>
+        <div class="footer-legal">
+          <a href="#footer">Privacy policy</a>
+          <a href="#footer">Terms of use</a>
+          <a href="#footer">Disclaimer</a>
+          <a href="#footer">Refund policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="cart-store.js"></script>
+  <script src="checkout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!-- Why Taal+ exists, layout D -->
+<style>
+.why-d { padding: 84px 0; background: var(--bg-cream); }
+.why-d p { font-size: 15.5px; line-height: 1.7; color: var(--text-body); }
+.why-d .section-title { font-size: 36px; text-wrap: balance; }
+.why-d h3 { font-family: var(--font-serif); font-size: 28px; font-weight: 500; line-height: 1.15; letter-spacing: -.01em; margin-bottom: 12px; }
+.why-d ul { list-style: none; margin: 0; padding: 0; }
+.why-d li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; }
+.why-d li svg { width: 18px; height: 18px; flex: none; }
+.why-d-head { max-width: 660px; margin-bottom: 36px; }
+.why-d-head .section-title { margin-bottom: 12px; }
+.why-d-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 20px; }
+.why-d-vision { grid-column: span 7; background: var(--bg-mint-card); border-radius: 16px; padding: 40px 44px; display: flex; flex-direction: column; justify-content: flex-end; min-height: 320px; }
+.why-d .why-d-vision p { font-family: var(--font-serif); font-size: 25px; line-height: 1.35; color: var(--text-dark); }
+.why-d-photo { grid-column: span 5; border-radius: 16px 96px 16px 16px; overflow: hidden; min-height: 320px; position: relative; }
+.why-d-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 35% 25%; transform: scale(1.06); }
+.why-d-nos { grid-column: span 5; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.why-d .why-d-nos li { background: #fff; border: 1px solid #ECEAE3; border-radius: 16px; padding: 20px; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; line-height: 1.35; }
+.why-d-nos svg { color: #2B6B52; }
+.why-d-promise { grid-column: span 7; background: var(--bg-forest); color: #fff; border-radius: 16px; padding: 40px 44px; display: flex; flex-direction: column; justify-content: center; }
+.why-d .why-d-promise p { color: var(--text-white-soft); }
+@media (max-width: 1024px) { .why-d-vision, .why-d-photo, .why-d-nos, .why-d-promise { grid-column: 1 / -1; } }
+@media (max-width: 768px) {
+.why-d { padding: 56px 0; }
+.why-d .section-title { font-size: 31px; }
+.why-d-vision, .why-d-promise { padding: 28px 24px; min-height: 0; } .why-d .why-d-vision p { font-size: 21px; }
+.why-d-nos { order: 3; }
+.why-d-photo { min-height: 260px; border-top-right-radius: 64px; }
+.why-d-grid, .why-d-nos { gap: 14px; }
+}
+</style>
+<section class="why-d" id="why">
+<div class="container"><div class="why-d-head"><span class="eyebrow"><span class="eyebrow-line"></span> WHY TAAL+ EXISTS</span><h2 class="section-title">Built so nobody faces care alone.</h2><p>Taal+ exists so every person seeking HIV prevention, ongoing treatment, or sexual healthcare finds a safe, medically sound space—without stigma, delays, or judgement.</p></div>
+<div class="why-d-grid"><div class="why-d-vision"><h3>Our Vision</h3><p>An India where everyone—regardless of identity, location, or status—can access accurate HIV care, PrEP, PEP, and sexual health support with complete dignity and peace of mind.</p></div>
+<div class="why-d-photo"><img src="Assets/about-pharmacy.jpg" alt="Pharmacist talking with a visitor at the counter" /></div>
+<ul class="why-d-nos"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No judgement</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No stigma</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No compromise on privacy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No unverified medicines</li></ul><div class="why-d-promise"><h3>Our Promise</h3><p>From your first consultation to your next refill, we promise strict confidentiality, genuine manufacturer-sourced medicines, and a care team that listens without judgement.</p></div></div></div>
+</section>

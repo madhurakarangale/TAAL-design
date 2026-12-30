@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taal+ — HIV &amp; Sexual Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=index-phone-layout" />
+</head>
+
+<body class="home-page">
+
+  <!-- 1. Header & Navigation -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <a href="index.html" class="brand-logo" aria-label="Taal+ Freedom to be you">
+          <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="brand-logo-img" />
+        </a>
+
+        <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-controls="headerNavigation"
+          aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="deliver-to" aria-label="Select delivery PIN code">
+          <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span class="deliver-text">
+            <span class="deliver-label">Deliver to</span>
+            <span class="deliver-value">Pune, 411001 <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></span>
+          </span>
+        </button>
+
+        <form class="header-search" role="search" onsubmit="return false;">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="medicineSearch" placeholder="Search medicines by name or composition"
+            aria-label="Search medicines by name or composition" />
+        </form>
+
+        <div class="header-actions">
+          <a href="#consult" class="btn-consult">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polygon points="23 7 16 12 23 17 23 7"></polygon>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+            </svg>
+            Consult a doctor
+          </a>
+          <a href="#signin" class="header-icon-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Sign in</span>
+          </a>
+          <span class="header-divider" aria-hidden="true"></span>
+          <a href="checkout.html" class="header-icon-link" id="cartLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span>Cart</span>
+            <span class="header-cart-count" id="cartCount" hidden>0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="header-nav" id="headerNavigation" aria-label="Main navigation">
+      <div class="container header-nav-inner">
+        <ul class="nav-links">
+          <li><a href="services.html">Our services <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="medicine.html">Pharmacy <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="#services">Book a lab test</a></li>
+          <li><a href="#reading-room">Health resources <svg class="chevron" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg></a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+        <!-- <div class="nav-utility">
+          <a href="#medicines" class="utility-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="12" y1="18" x2="12" y2="12"></line>
+              <polyline points="9 15 12 12 15 15"></polyline>
+            </svg>
+            Upload prescription
+          </a>
+          <a href="#delivery" class="utility-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+              </path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            Track order
+          </a>
+        </div> -->
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 2. Top Announcement Bar -->
+    <div class="announcement-bar">
+      <div class="container announcement-inner">
+        <svg class="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <p>
+          <strong>Possible HIV exposure?</strong> Seek care immediately. PEP must start within 72 hours.
+          <a href="#faq" class="announcement-link">Get urgent PEP help <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </div>
+
+    <!-- 3. Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg">
+        <img src="Assets/hero-couple.jpg" alt="Two smiling men in a warm green setting" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          Online across India &nbsp;·&nbsp; In person in Pune
+        </p>
+        <h1 class="hero-title">
+          HIV &amp; sexual healthcare,<br />
+          <span class="hero-accent">on your terms.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Talk privately with a doctor, get tested or refill your prescription. We’re here to help, without judgement.
+        </p>
+        <div class="hero-ctas">
+          <a href="#consult" class="btn-lime">Book a consultation <span aria-hidden="true">→</span></a>
+          <a href="medicine.html" class="btn-outline-white">Order medicines</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Taal+ -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="eyebrow"><span class="eyebrow-line"></span> ABOUT TAAL+</span>
+          <h2 class="section-title">20 years of trust, care and community.</h2>
+          <p>
+            In 2006, people living with HIV started a community pharmacy in Pune to make treatment more affordable.
+          </p>
+          <p>
+            Today, Taal+ brings HIV prevention, treatment, sexual health and mental health support together, online and
+            in our Pune clinic.
+          </p>
+          <a href="about.html" class="link-underline">Read our story <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="about-visual">
+          <div class="about-single-frame" id="aboutVisualFrame">
+            <svg class="about-geo about-geo-tl" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path class="about-geo-path" d="M 18 120 L 18 28 A 10 10 0 0 1 28 18 L 120 18" pathLength="100" />
+            </svg>
+            <svg class="about-geo about-geo-br" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path class="about-geo-path" d="M 102 0 L 102 92 A 10 10 0 0 1 92 102 L 0 102" pathLength="100" />
+            </svg>
+            <img src="Assets/about-consultation.jpg" alt="Doctor speaking warmly with a patient"
+              class="about-single-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. What can we help you with? -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="eyebrow"><span class="eyebrow-line"></span> services </span>
+            <h2 class="section-title">What can we help you with?</h2>
+            <p class="section-subtitle">Confidential consultations, testing, and ongoing treatment for HIV, Hepatitis B
+              &amp; C, PEP, and PrEP.</p>
+          </div>
+          <a href="services.html" class="link-arrow">All services <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card-large">
+            <img src="Assets/service-talk.jpg" alt="Smiling person on a video consultation" class="service-large-bg" />
+            <div class="service-large-overlay"></div>
+            <div class="service-large-content">
+              <svg class="service-video-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+              </svg>
+              <h3>Talk to a doctor</h3>
+              <p>Book a private video call or see a doctor in Pune.</p>
+              <a href="#consult" class="btn-white">See fees &amp; availability <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <div class="services-stack">
+            <article class="service-card-small">
+              <div class="service-small-text">
+                <h3>Prevent HIV with PrEP</h3>
+                <p>Find out if PrEP is right for you and which tests you’ll need.</p>
+                <a href="#medicines" class="link-arrow-sm">Explore PrEP <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="service-small-img">
+                <img src="Assets/service-prep.jpg" alt="Man resting in warm sunlight" />
+              </div>
+            </article>
+
+            <article class="service-card-small">
+              <div class="service-small-text">
+                <h3>Living with HIV</h3>
+                <p>Get help starting treatment, managing ART or arranging a refill.</p>
+                <a href="#medicines" class="link-arrow-sm">Explore HIV care <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="service-small-img">
+                <img src="Assets/service-hiv.jpg" alt="Smiling woman in sunlight" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted Pharma Brands Ribbon -->
+    <section class="brands-ribbon" aria-label="Trusted pharmaceutical partners">
+      <div class="brands-track">
+        <div class="brands-group">
+          <span class="brand-wordmark brand-serif">Emcure Pharma</span>
+          <span class="brand-dot" aria-hidden="true">•</span>
+          <span class="brand-wordmark brand-ruled">HETERO</span>
+          <span class="brand-dot" aria-hidden="true">•</span>
+          <span class="brand-wordmark brand-oval">Cipla</span>
+          <span class="brand-dot" aria-hidden="true">•</span>
+          <span class="brand-wordmark brand-tracked">AUROBINDO</span>
+          <span class="brand-dot" aria-hidden="true">•</span>
+        </div>
+        <div class="brands-group" aria-hidden="true">
+          <span class="brand-wordmark brand-serif">Emcure Pharma</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-ruled">HETERO</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-oval">Cipla</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-tracked">AUROBINDO</span>
+          <span class="brand-dot">•</span>
+        </div>
+        <div class="brands-group" aria-hidden="true">
+          <span class="brand-wordmark brand-serif">Emcure Pharma</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-ruled">HETERO</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-oval">Cipla</span>
+          <span class="brand-dot">•</span>
+          <span class="brand-wordmark brand-tracked">AUROBINDO</span>
+          <span class="brand-dot">•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Find your prescribed medicines -->
+    <section class="medicines-section" id="medicines">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Find your prescribed medicines</h2>
+          <a href="medicine.html" class="link-arrow">View all medicines <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="med-tabs-bar">
+          <div class="med-tabs" role="tablist" aria-label="Medicine categories">
+            <button type="button" class="med-tab active" data-category="hiv" role="tab" aria-selected="true">HIV
+              treatment</button>
+            <button type="button" class="med-tab" data-category="hepatitis" role="tab" aria-selected="false">Hepatitis B
+              &amp; C</button>
+            <button type="button" class="med-tab" data-category="prep" role="tab" aria-selected="false">PrEP</button>
+            <button type="button" class="med-tab" data-category="pep" role="tab" aria-selected="false">PEP</button>
+            <!-- <button type="button" class="med-tab" data-category="tests" role="tab" aria-selected="false">HIV &amp; STI
+              tests</button>
+            <button type="button" class="med-tab" data-category="wellness" role="tab" aria-selected="false">Sexual
+              wellness</button>
+            <button type="button" class="med-tab" data-category="vitamins" role="tab" aria-selected="false">Vitamins
+              &amp; immunity</button> -->
+          </div><br>
+          <!-- <a href="#medicines" class="reorder-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+            Reorder
+          </a> -->
+        </div>
+
+        <div class="med-grid" id="medGrid">
+          <article class="med-card" data-category="hiv">
+            <div class="med-img-box">
+              <span class="discount-badge">35% off</span>
+              <img src="C:\Users\Madhura\OneDrive\Desktop\Internship Crezvatic\Final\Assets\2.webp"
+                alt="Virapil tablets bottle and box" />
+            </div>
+            <div class="med-info">
+              <div class="med-title-row">
+                <h3><a href="product.html">Virapil</a></h3>
+                <span class="rx-label">Rx required</span>
+              </div>
+              <p class="med-pack">Pack of 30 tablets · Emcure</p>
+              <div class="med-price-row">
+                <span class="med-price">₹1,950</span>
+                <span class="med-mrp">MRP <s>₹3,000</s></span>
+              </div>
+              <button type="button" class="btn-add-cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <article class="med-card" data-category="hiv">
+            <div class="med-img-box">
+              <span class="discount-badge">38% off</span>
+              <img src="C:\Users\Madhura\OneDrive\Desktop\Internship Crezvatic\Final\Assets\spegra.webp"
+                alt="Spegra tablets bottle and box" />
+            </div>
+            <div class="med-info">
+              <div class="med-title-row">
+                <h3><a href="product.html">Spegra</a></h3>
+                <span class="rx-label">Rx required</span>
+              </div>
+              <p class="med-pack">Pack of 30 tablets · Emcure</p>
+              <div class="med-price-row">
+                <span class="med-price">₹2,480</span>
+                <span class="med-mrp">MRP <s>₹4,000</s></span>
+              </div>
+              <button type="button" class="btn-add-cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <article class="med-card" data-category="hiv">
+            <div class="med-img-box">
+              <span class="discount-badge">28% off</span>
+              <img src="C:\Users\Madhura\OneDrive\Desktop\Internship Crezvatic\Final\Assets\1.png"
+                alt="Auroteg-50 tablets box" />
+            </div>
+            <div class="med-info">
+              <div class="med-title-row">
+                <h3><a href="product.html">Auroteg-50</a></h3>
+                <span class="rx-label">Rx required</span>
+              </div>
+              <p class="med-pack">Pack of 30 tablets · Aurobindo</p>
+              <div class="med-price-row">
+                <span class="med-price">₹1,150</span>
+                <span class="med-mrp">MRP <s>₹1,600</s></span>
+              </div>
+              <button type="button" class="btn-add-cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+
+          <article class="med-card" data-category="hiv">
+            <div class="med-img-box">
+              <span class="discount-badge">42% off</span>
+              <img src="C:\Users\Madhura\OneDrive\Desktop\Internship Crezvatic\Final\Assets\3.webp"
+                alt="Taftrio tablets bottle and box" />
+            </div>
+            <div class="med-info">
+              <div class="med-title-row">
+                <h3><a href="product.html">Taftrio</a></h3>
+                <span class="rx-label">Rx required</span>
+              </div>
+              <p class="med-pack">Pack of 30 tablets · Hetero</p>
+              <div class="med-price-row">
+                <span class="med-price">₹2,800</span>
+                <span class="med-mrp">MRP <s>₹4,800</s></span>
+              </div>
+              <button type="button" class="btn-add-cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="med-footer-note">
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            A pharmacist will check your prescription before dispatch.
+          </p>
+          <a href="checkout.html" class="link-arrow-sm">Upload prescription <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 9. Discreet Delivery Banner -->
+    <section class="delivery-section" id="delivery">
+      <div class="container">
+        <div class="delivery-card">
+          <div class="delivery-img">
+            <img src="Assets/delivery-parcel.jpg" alt="Hand holding an unmarked brown padded parcel" />
+          </div>
+          <div class="delivery-content">
+            <span class="eyebrow"><span class="eyebrow-line"></span> DISCREET DELIVERY</span>
+            <h2 class="section-title">Plain packaging.<br />Private delivery.</h2>
+            <p>
+              We send medicines in unmarked parcels. No medicine names appear on the outside.
+            </p>
+            <a href="#delivery" class="link-underline">How delivery works <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Clinical Expertise / Meet the doctors -->
+    <section class="doctors-section" id="doctors">
+      <div class="container doctors-grid">
+        <div class="doctors-intro">
+          <span class="eyebrow"><span class="eyebrow-line"></span> CLINICAL EXPERTISE</span>
+          <h2 class="section-title">Meet the doctors<br /><span class="doctors-title-accent">behind your care</span>
+          </h2>
+          <p class="section-desc">
+            Find a specialist you feel comfortable talking to about HIV, Hepatitis B &amp; C, PEP, PrEP, or sexual
+            health.
+          </p>
+          <a href="#consult" class="link-underline">Medical advisory board <span aria-hidden="true">↗</span></a>
+          <!-- <div class="doctors-controls" aria-label="Doctor carousel controls">
+            <button type="button" class="doctors-nav-btn" id="prevDoctor" aria-label="Previous doctor">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="doctors-nav-btn" id="nextDoctor" aria-label="Next doctor">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="doctors-dots" id="doctorsDots" aria-label="Select doctor"></div>
+          </div> -->
+        </div>
+
+        <div class="doctors-viewport" id="doctorsViewport">
+          <div class="doctors-track" id="doctorsTrack">
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-smita.jpg" alt="Dr. Smita Mahindrakar" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Smita Mahindrakar</h3>
+                <p class="doctor-specialty">HIV prevention &amp; ART</p>
+                <ul class="doctor-bullets">
+                  <li>HIV Prevention (PrEP &amp; PEP) Specialist</li>
+                  <li>Antiretroviral Therapy (ART) Management</li>
+                  <li>Patient-centered confidential care</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">15+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-apparao.jpg" alt="Dr. Apparao Kale" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Apparao Kale</h3>
+                <p class="doctor-specialty">Sexual &amp; reproductive health</p>
+                <ul class="doctor-bullets">
+                  <li>Sexual &amp; Reproductive Health Physician</li>
+                  <li>STI Screening &amp; Comprehensive Treatment</li>
+                  <li>Evidence-based clinical counselling</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">18+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-sunil.jpg" alt="Dr. Sunil Gaikwad" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Sunil Gaikwad</h3>
+                <p class="doctor-specialty">HIV &amp; infectious diseases</p>
+                <ul class="doctor-bullets">
+                  <li>HIV &amp; Infectious Diseases Specialist</li>
+                  <li>Long-term ART &amp; Viral Load Care</li>
+                  <li>Online &amp; Pune clinic consultations</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">16+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-4.png" alt="Dr. Ananya Deshmukh" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Ananya Deshmukh</h3>
+                <p class="doctor-specialty">Hepatitis B &amp; C Care</p>
+                <ul class="doctor-bullets">
+                  <li>Viral Hepatitis &amp; Liver Health Specialist</li>
+                  <li>Direct-Acting Antiviral (DAA) Therapy</li>
+                  <li>Confidential follow-up &amp; lab review</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">12+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-5.png" alt="Dr. Rohan Kulkarni" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Rohan Kulkarni</h3>
+                <p class="doctor-specialty">PrEP &amp; Urgent PEP Care</p>
+                <ul class="doctor-bullets">
+                  <li>72-Hour Post-Exposure Prophylaxis (PEP)</li>
+                  <li>Daily &amp; Event-Driven PrEP Guidance</li>
+                  <li>Judgement-free online consultations</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">10+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-6.png" alt="Dr. Priya Joshi" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Priya Joshi</h3>
+                <p class="doctor-specialty">Women’s Sexual Health</p>
+                <ul class="doctor-bullets">
+                  <li>STI Prevention &amp; Screening Specialist</li>
+                  <li>HIV &amp; Hepatitis Care for Women</li>
+                  <li>Supportive clinical counselling</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">14+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="doctor-card">
+              <div class="doctor-photo">
+                <img src="Assets/doc-7.png" alt="Dr. Vikram Patil" />
+              </div>
+              <div class="doctor-body">
+                <h3>Dr. Vikram Patil</h3>
+                <p class="doctor-specialty">Internal Medicine &amp; HIV</p>
+                <ul class="doctor-bullets">
+                  <li>Comprehensive ART &amp; Co-infection Care</li>
+                  <li>Hepatitis B &amp; C Co-management</li>
+                  <li>In-clinic &amp; teleconsultation care</li>
+                </ul>
+              </div>
+              <div class="doctor-footer">
+                <span class="doctor-exp">11+ Years of Experience</span>
+                <a href="#consult" class="card-link">View profile <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- 6. Why Taal+ -->
+    <section class="why-section">
+      <div class="container">
+        <div class="why-top">
+          <div class="why-intro">
+            <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> WHY TAAL+</span>
+            <h2 class="why-title">One team for your ongoing care.</h2>
+            <p class="why-desc">
+              From your first question to your next refill, our doctors and pharmacy work together to help you stay on
+              track.
+            </p>
+            <a href="about.html" class="link-underline-white">How we work <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="why-features">
+            <div class="why-feature">
+              <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h3>Community-led</h3>
+              <p>Founded by people living with HIV, with patients at the heart of our work.</p>
+            </div>
+
+            <div class="why-feature">
+              <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3">
+                </path>
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"></path>
+                <circle cx="20" cy="10" r="2"></circle>
+              </svg>
+              <h3>Specialist support</h3>
+              <p>Talk to doctors experienced in HIV prevention and treatment.</p>
+            </div>
+
+            <div class="why-feature">
+              <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <h3>Private consultations</h3>
+              <p>Ask sensitive questions in confidence, online or at the clinic.</p>
+            </div>
+
+            <div class="why-feature">
+              <svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path>
+                <path d="m8.5 8.5 7 7"></path>
+              </svg>
+              <h3>Licensed pharmacy</h3>
+              <p>Get help with prescriptions, refills and discreet delivery.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-stats">
+          <div class="stat-item">
+            <div class="stat-value">2006</div>
+            <div class="stat-label">Founded in Pune</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">20 years</div>
+            <div class="stat-label">Of community-led care</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">Across India</div>
+            <div class="stat-label">Online consultations</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">Mon – Sat</div>
+            <div class="stat-label">Pune clinic hours · 9:30 am – 6:30 pm</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- 10. In our community's words (Carousel) -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="eyebrow"><span class="eyebrow-line"></span> PUBLIC REVIEWS </span>
+            <h2 class="section-title">In our community’s words</h2>
+            <p class="section-subtitle">Real experiences from patients who trust our care team for HIV, Hepatitis B
+              &amp; C, PEP, and PrEP.</p>
+          </div>
+        </div>
+
+        <div class="reviews-bento" id="reviewsBento">
+          <!-- Mobile-only decorative paper clip attached at upper-left corner -->
+          <span class="reviews-paperclip" aria-hidden="true">
+            <svg viewBox="0 0 40 72" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M14 26V50C14 58.284 20.716 65 29 65C33.418 65 37 61.418 37 57V17C37 9.268 30.732 3 23 3C15.268 3 9 9.268 9 17V51C9 55.418 12.582 59 17 59C21.418 59 25 55.418 25 51V22" />
+            </svg>
+          </span>
+          <article class="review-card review-card-tall">
+            <div class="review-rating">
+              <svg class="google-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-8.97z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z" />
+              </svg>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <h3 class="review-headline">Genuine care</h3>
+            <p class="review-body">
+              “It felt more like genuine care than just a business transaction. Discreet packaging arrived on time and
+              the pharmacist explained everything clearly.”
+            </p>
+            <div class="review-author">
+              <strong>Verified Patient</strong>
+              <span>Pharmacy service &nbsp;·&nbsp; Google review</span>
+            </div>
+          </article>
+
+          <div class="reviews-stack">
+            <article class="review-card">
+              <div class="review-rating">
+                <svg class="google-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-8.97z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z" />
+                </svg>
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              </div>
+              <p class="review-body">
+                “Staff is cooperative and knowledgeable. Affordable medicines and warm support whenever I need a
+                refill.”
+              </p>
+              <div class="review-author">
+                <strong>Care team</strong>
+                <span>Google review</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-rating">
+                <svg class="google-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-8.97z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z" />
+                </svg>
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              </div>
+              <p class="review-body">
+                “Comfortable environment. You never feel judged when asking questions or visiting the clinic.”
+              </p>
+              <div class="review-author">
+                <strong>Clinic visit</strong>
+                <span>Google review</span>
+              </div>
+            </article>
+          </div>
+
+          <article class="review-card review-card-tall">
+            <div class="review-rating">
+              <svg class="google-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-8.97z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z" />
+              </svg>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <h3 class="review-headline">Thoughtful &amp; private</h3>
+            <p class="review-body">
+              “The online doctor consultation was private, respectful, and reassuring. The doctor listened carefully,
+              answered every question, and explained things clearly without rushing.”
+            </p>
+            <div class="review-author">
+              <strong>Verified Patient</strong>
+              <span>Video consultation &nbsp;·&nbsp; Google review</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-mobile-controls" id="reviewsMobileControls" aria-label="Review card controls">
+
+          <button type="button" class="reviews-mobile-next" id="nextReviewStackBtn">
+            Next review <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. The reading room -->
+    <section class="reading-section" id="reading-room">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <span class="eyebrow"><span class="eyebrow-line"></span> BLOGS </span>
+            <h2 class="section-title">The reading room</h2>
+            <p class="section-subtitle">Clear, judgement-free guides on HIV, Hepatitis B &amp; C, PEP, PrEP, and
+              testing.</p>
+          </div>
+          <a href="#reading-room" class="link-arrow">All articles <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="reading-grid">
+          <article class="article-card">
+            <a href="#reading-room" class="article-link">
+              <div class="article-img">
+                <img src="Assets/article-1.jpg" alt="Minimalist arches in green and terracotta" />
+              </div>
+              <span class="article-tag">HIV care</span>
+              <div class="article-title-row">
+                <h3>How are PrEP, PEP and ART different?</h3>
+                <span class="article-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="article-card">
+            <a href="#reading-room" class="article-link">
+              <div class="article-img">
+                <img src="Assets/article-2.jpg" alt="Blood sample collection tube" />
+              </div>
+              <span class="article-tag">Testing</span>
+              <div class="article-title-row">
+                <h3>What to expect when you go for an HIV test</h3>
+                <span class="article-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="article-card">
+            <a href="#reading-room" class="article-link">
+              <div class="article-img">
+                <img src="Assets/article-3.jpg" alt="Man smiling on an online video consultation" />
+              </div>
+              <span class="article-tag">Consultations</span>
+              <div class="article-title-row">
+                <h3>How to prepare for your first online consultation</h3>
+                <span class="article-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Frequently asked questions -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <p class="faq-sub">Can’t find the answer you need?</p>
+          <a href="#footer" class="link-underline">Contact our care team <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>What should I do after a possible HIV exposure?</span>
+              <span class="faq-toggle" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-answer">
+              <p>Go to the nearest emergency department or speak to a doctor immediately. PEP must start within 72 hours
+                of exposure. The sooner you start, the better. Don’t wait for a callback.</p>
+              <a href="#consult" class="faq-inline-link">Get urgent PEP help <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I book a private consultation?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Click “Consult a doctor” or “Book a consultation” to choose an online video call across India or an
+                in-person appointment at our Pune clinic.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I get tested before starting PrEP?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. A baseline HIV test and kidney function check are recommended before starting PrEP. Our care team
+                can help arrange lab testing.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do I need a prescription to order medicines?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, prescription medicines require a valid doctor’s prescription. You can upload your prescription
+                during checkout and our pharmacist will verify it before dispatch.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What will appear on my parcel?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>All orders are shipped in plain, unmarked packaging with no medicine names or clinic details visible on
+                the outside.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I track an order or request a refill?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Use the “Track order” link in the top navigation or sign in to your account to view delivery status and
+                schedule quick refills.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I visit the clinic in Pune?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Our Pune clinic is located at 401–404 Ganga Prestige Arcade, Laxmi Road, New Nana Peth, Pune, and
+                is open Mon – Sat, 9:30 am – 6:30 pm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Let's talk in confidence CTA Banner -->
+    <section class="confidence-banner" id="consult">
+      <div class="container confidence-inner">
+        <div class="confidence-text">
+          <h2>Let’s talk in confidence.</h2>
+          <p>Meet a doctor online or at our Pune clinic.</p>
+        </div>
+        <div class="confidence-actions">
+          <a href="#consult" class="btn-dark">Book a consultation <span aria-hidden="true">→</span></a>
+          <a href="tel:+917030920606" class="btn-outline-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            Call the care team
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-box">
+            <img src="Assets/taal-logo.png" alt="taal+ Freedom to be you." class="footer-logo-img" />
+          </div>
+          <p class="footer-tagline">Community-led HIV and sexual healthcare since 2006.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Care</h4>
+          <ul>
+            <li><a href="#consult">Book a consultation</a></li>
+            <li><a href="#services">HIV prevention (PrEP)</a></li>
+            <li><a href="#faq">Urgent PEP support</a></li>
+            <li><a href="#services">HIV treatment (ART)</a></li>
+            <li><a href="#services">Lab testing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pharmacy</h4>
+          <ul>
+            <li><a href="medicine.html">Find medicines</a></li>
+            <li><a href="checkout.html">Upload prescription</a></li>
+            <li><a href="medicine.html">Refill an order</a></li>
+            <li><a href="#delivery">Track a delivery</a></li>
+            <li><a href="#delivery">Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#reading-room">The reading room</a></li>
+            <li><a href="#doctors">Meet the doctors</a></li>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#footer">Contact us</a></li>
+            <li><a href="tel:+917030920606">WhatsApp us</a></li>
+            <li><a href="#signin">Sign in</a></li>
+            <li><a href="#footer">Order support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-contact-bar">
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>401–404 Ganga Prestige Arcade, Laxmi Road,<br />New Nana Peth, Pune, Maharashtra 411002</span>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+          </svg>
+          <a href="tel:+917030920606">+91 70309 20606</a>
+        </div>
+
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <a href="mailto:contact@taalhealthcare.com">contact@taalhealthcare.com</a>
+        </div>
+
+        <a href="#footer" class="directions-link">Get directions <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="footer-disclaimer-row">
+        <p>Health information on this site is for education. For personal medical advice, please speak to a doctor.</p>
+        <div class="footer-socials">
+          <a href="#footer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="#footer">Facebook <span aria-hidden="true">↗</span></a>
+          <a href="#footer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 TAAL PLUS CHC PVT. LTD.</p>
+        <div class="footer-legal">
+          <a href="#footer">Privacy policy</a>
+          <a href="#footer">Terms of use</a>
+          <a href="#footer">Disclaimer</a>
+          <a href="#footer">Refund policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart-store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
